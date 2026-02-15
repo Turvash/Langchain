@@ -1,0 +1,1 @@
+# insted of writing RunnableSequence(Prompt2, model, parser), we can write Prompt2 | model | parser. This is because of the __or__ method defined in Runnable which allows us to use the | operator to chain runnables together. This makes the code more concise and easier to read.
